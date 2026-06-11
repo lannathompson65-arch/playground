@@ -25,7 +25,7 @@
         "postinstall": "npm run install:playground"
     },
     "devDependencies": {
-        "@11ty/eleventy": "^1.0.1",
+        "@11ty/eleventy": "^3.1.6",
         "@11ty/eleventy-img": "^1.0.0",
         "@11ty/eleventy-navigation": "^0.3.2",
         "@11ty/eleventy-plugin-syntaxhighlight": "^3.1.2",
@@ -43,11 +43,11 @@
         "eslint-plugin-node": "^11.1.0",
         "eslint-plugin-react": "^7.29.4",
         "eslint-plugin-react-hooks": "^4.5.0",
-        "express": "^4.17.3",
+        "express": "^4.22.0",
         "imagemin": "^8.0.1",
         "imagemin-cli": "^7.0.0",
-        "js-yaml": "^3.14.1",
-        "morgan": "^1.10.0",
+        "js-yaml": "^3.14.2",
+        "morgan": "^1.11.0",
         "node-polyfill-webpack-plugin": "^1.1.4",
         "npm-run-all": "^4.1.5",
         "regenerator-runtime": "^0.13.5",
@@ -55,7 +55,7 @@
         "sass": "^1.52.1",
         "sass-loader": "^12.6.0",
         "style-loader": "^3.3.1",
-        "webpack": "^5.70.0",
+        "webpack": "^5.107.2",
         "webpack-cli": "^4.9.2"
     },
     "dependencies": {
